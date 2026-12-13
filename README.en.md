@@ -2,9 +2,9 @@
 
 # Codex Port
 
-> **Preview and port your favorite Codex skills safely into DeepSeek Harness.**
+> **Preview your local Codex skills and choose which ones to bring into DeepSeek Harness.**
 
-Codex skill porting plugin for DeepSeek Harness (`>=0.2.2-rc.3`): discovers local skills, previews target paths and name collisions before copying, preserves invocation policies and licenses, and handles Windows paths cleanly.
+Scan local skill folders offline and inspect destination paths and name conflicts before importing. The import preserves invocation policies and license notices and supports Windows paths. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/dsh-codex-port)](https://www.npmjs.com/package/dsh-codex-port) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-codex-port-downloads.svg)](https://www.npmjs.com/package/dsh-codex-port) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-codex-port-total-downloads.svg)](https://www.npmjs.com/package/dsh-codex-port)
 

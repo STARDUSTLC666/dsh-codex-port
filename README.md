@@ -2,9 +2,9 @@
 
 # Codex Port
 
-> **安全预览并一键将常用 Codex 技能移植到 DeepSeek Harness。**
+> **挑出常用的 Codex 技能，先看导入结果，再放进 DeepSeek Harness。**
 
-DeepSeek Harness（`>=0.2.2-rc.3`）Codex 技能移植插件：离线发现本机技能、先预览目标路径与同名冲突再按需导入，完整保留调用策略与许可说明，并原生适配 Windows 路径。
+插件在本机查找技能。预览会列出目标路径和同名冲突，方便你决定导入哪些技能。导入时保留原有调用策略和许可说明，支持 Windows 路径。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/dsh-codex-port)](https://www.npmjs.com/package/dsh-codex-port) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-codex-port-downloads.svg)](https://www.npmjs.com/package/dsh-codex-port) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-codex-port-total-downloads.svg)](https://www.npmjs.com/package/dsh-codex-port)
 
