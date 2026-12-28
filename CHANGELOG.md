@@ -1,5 +1,10 @@
 # 更新记录
 
+## 0.4.28 (2026-12-29)
+
+- 升级共享更新组件至 0.2.14。在支持按包名筛选的 DSH 上，周期检查只读取受管插件，减少空闲时的主线程停顿。见 [dsh-suite#3](https://github.com/STARDUSTLC666/dsh-suite/issues/3)。
+- Limit periodic update scans to managed bundles on hosts that support filtering by name.
+
 ## 0.4.27 (2026-12-27)
 
 - 修复 DSH 0.3.0-rc.3 启动时更新组件读取未注入的 root 导致的崩溃。服务端和网页端均兼容 Cordis 4.1 和 4.2。
